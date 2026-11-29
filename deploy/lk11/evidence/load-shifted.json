@@ -1,0 +1,22 @@
+{
+  "started_at": "2026-11-29T08:26:43.850354+00:00",
+  "finished_at": "2026-11-29T08:30:43.984913+00:00",
+  "phase": "shifted",
+  "synthetic_traffic": true,
+  "duration_seconds": 240,
+  "concurrency": 6,
+  "target_rps": 12.0,
+  "requests": 2880,
+  "successes": 2880,
+  "failures": 0,
+  "observed_rps": 12.0,
+  "client_p95_seconds": 0.052079509000122925,
+  "backends": {
+    "172.19.0.6:8080": 960,
+    "172.19.0.3:8080": 960,
+    "172.19.0.5:8080": 960
+  },
+  "predictions": {
+    "negative": 2880
+  }
+}

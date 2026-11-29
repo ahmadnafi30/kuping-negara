@@ -1,0 +1,14 @@
+{
+  "model_name": "kuping-negara-sentiment-lk07-simulation",
+  "version": "1",
+  "stage": "Production",
+  "production_uri": "models:/kuping-negara-sentiment-lk07-simulation/Production",
+  "pinned_uri": "models:/kuping-negara-sentiment-lk07-simulation/1",
+  "run_id": "b24847e7c86040acbeada6bc373861d2",
+  "artifact_sha256": "b22f4b288a4d0f443e542eb4c88c5e89d7bbe0c2cf12a9699de2e4e7cc91e0f5",
+  "tracking_uri": "http://127.0.0.1:5000",
+  "mlflow_version": "3.17.1",
+  "exported_at": "2026-11-27T05:45:54.126278+00:00",
+  "simulation_only": "true",
+  "deployment_approved": "false"
+}

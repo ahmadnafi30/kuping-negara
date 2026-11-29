@@ -1,0 +1,6 @@
+{
+  "image_id": "sha256:9ad81a010c4ea3ed51f5f0eee85feebe505007678c02c3ec93009fea563800fb",
+  "base_image_id": "sha256:bd55d8bdfb6a386a02f7354d354d6ca64f94d8fc5388dd2f306a44c4f2877f34",
+  "artifact_sha256": "b22f4b288a4d0f443e542eb4c88c5e89d7bbe0c2cf12a9699de2e4e7cc91e0f5",
+  "built_at": "2026-11-29T08:19:38.993375+00:00"
+}

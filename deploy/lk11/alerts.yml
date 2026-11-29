@@ -1,0 +1,33 @@
+groups:
+  - name: kuping-negara
+    rules:
+      - alert: ModelReplicaUnavailable
+        expr: sum(up{job="model"}) < 3 or absent(up{job="model"})
+        for: 30s
+        labels: {severity: critical}
+        annotations:
+          summary: Fewer than three model replicas can be scraped
+      - alert: InferenceHighLatency
+        expr: histogram_quantile(0.95, sum by (le) (rate(kn_inference_http_duration_seconds_bucket[2m]))) > 0.5
+        for: 1m
+        labels: {severity: warning}
+        annotations:
+          summary: Inference p95 exceeds provisional 500 ms demo threshold
+      - alert: InferenceErrorRate
+        expr: sum(rate(kn_inference_requests_total{status=~"5.."}[2m])) / clamp_min(sum(rate(kn_inference_requests_total[2m])), 0.001) > 0.05
+        for: 1m
+        labels: {severity: warning}
+        annotations:
+          summary: Inference server error rate exceeds 5 percent
+      - alert: PredictionDistributionChanged
+        expr: kn_prediction_js_divergence > 0.1 and kn_prediction_window_rows >= 100
+        for: 1m
+        labels: {severity: warning}
+        annotations:
+          summary: Prediction mix differs from synthetic baseline; review required
+      - alert: MonitoringInstrumentationFailed
+        expr: increase(kn_monitoring_failures_total[2m]) > 0
+        for: 10s
+        labels: {severity: warning}
+        annotations:
+          summary: Probability monitoring failed; review adapter logs and model contract
