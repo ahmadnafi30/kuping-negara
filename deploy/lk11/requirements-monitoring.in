@@ -1,0 +1,3 @@
+# Additional dependencies for the isolated LK-11 serving image.
+prometheus-client==0.26.0
+psutil==7.2.2

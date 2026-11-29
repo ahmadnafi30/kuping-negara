@@ -1,0 +1,9 @@
+*
+!Dockerfile
+!requirements-monitoring.txt
+!monitoring.py
+!app.py
+!.artifacts
+.artifacts/*
+!.artifacts/production.json
+!.artifacts/baseline.json

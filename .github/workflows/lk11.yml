@@ -1,0 +1,41 @@
+name: LK-11 monitoring
+
+on:
+  push:
+    paths: ["deploy/lk11/**", ".github/workflows/lk11.yml"]
+  pull_request:
+    paths: ["deploy/lk11/**", ".github/workflows/lk11.yml"]
+
+permissions:
+  contents: read
+
+jobs:
+  monitoring:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: |
+            deploy/lk10/requirements-tools.txt
+            deploy/lk11/requirements-monitoring.txt
+      - name: Install monitoring and test dependencies
+        run: python -m pip install -r deploy/lk10/requirements-tools.txt -r deploy/lk11/requirements-monitoring.txt pytest httpx pyyaml ruff
+      - name: Check monitoring code and regression tests
+        run: |
+          python -m ruff check deploy/lk11
+          python -m ruff format --check deploy/lk11
+          python -m pytest deploy/lk10/tests deploy/lk11/tests -q
+      - name: Validate Compose and Prometheus rules
+        env:
+          GRAFANA_ADMIN_PASSWORD: ci-ephemeral-config-check
+        run: |
+          docker compose -f deploy/lk11/docker-compose.yaml config --quiet
+          docker run --rm --entrypoint promtool -v "$PWD/deploy/lk11:/etc/prometheus:ro" prom/prometheus:v3.10.0 check config /etc/prometheus/prometheus.yml
+      - name: Check generated dashboard is current
+        run: |
+          python deploy/lk11/generate_dashboard.py
+          git diff --exit-code -- deploy/lk11/grafana/dashboards/kuping-negara.json

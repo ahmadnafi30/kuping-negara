@@ -1,0 +1,26 @@
+{
+  "name": "Kuping Negara - LK-11 monitoring",
+  "build": {
+    "dockerfile": "../lk10/Dockerfile"
+  },
+  "features": {
+    "ghcr.io/devcontainers/features/docker-in-docker:2": {},
+    "ghcr.io/devcontainers/features/sshd:1": {}
+  },
+  "postCreateCommand": "python -m pip install --disable-pip-version-check -r deploy/lk10/requirements-tools.txt -r deploy/lk11/requirements-monitoring.txt pytest httpx",
+  "customizations": {
+    "vscode": {
+      "extensions": ["ms-python.python"],
+      "settings": {
+        "python.defaultInterpreterPath": "/usr/local/bin/python"
+      }
+    }
+  },
+  "forwardPorts": [3000, 9090, 8003],
+  "portsAttributes": {
+    "3000": {"label": "Grafana LK-11", "onAutoForward": "notify"},
+    "9090": {"label": "Prometheus LK-11", "onAutoForward": "notify"},
+    "8003": {"label": "Model gateway LK-11"}
+  },
+  "remoteUser": "vscode"
+}

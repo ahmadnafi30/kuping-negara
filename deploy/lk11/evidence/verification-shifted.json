@@ -1,0 +1,936 @@
+{
+  "checked_at": "2026-11-29T08:30:44.377559+00:00",
+  "status": "PASS",
+  "replicas": [
+    {
+      "name": "/kuping-negara-lk11-api-service-1",
+      "image_id": "sha256:9ad81a010c4ea3ed51f5f0eee85feebe505007678c02c3ec93009fea563800fb",
+      "health": "healthy"
+    },
+    {
+      "name": "/kuping-negara-lk11-api-service-2",
+      "image_id": "sha256:9ad81a010c4ea3ed51f5f0eee85feebe505007678c02c3ec93009fea563800fb",
+      "health": "healthy"
+    },
+    {
+      "name": "/kuping-negara-lk11-api-service-3",
+      "image_id": "sha256:9ad81a010c4ea3ed51f5f0eee85feebe505007678c02c3ec93009fea563800fb",
+      "health": "healthy"
+    }
+  ],
+  "targets": [
+    {
+      "discoveredLabels": {
+        "__address__": "172.19.0.3:8080",
+        "__meta_dns_name": "api-service",
+        "__metrics_path__": "/metrics",
+        "__scheme__": "http",
+        "__scrape_interval__": "5s",
+        "__scrape_timeout__": "4s",
+        "job": "model"
+      },
+      "labels": {
+        "instance": "172.19.0.3:8080",
+        "job": "model"
+      },
+      "scrapePool": "model",
+      "scrapeUrl": "http://172.19.0.3:8080/metrics",
+      "globalUrl": "http://172.19.0.3:8080/metrics",
+      "lastError": "",
+      "lastScrape": "2026-11-29T08:30:42.481719421Z",
+      "lastScrapeDuration": 0.006006551,
+      "health": "up",
+      "scrapeInterval": "5s",
+      "scrapeTimeout": "4s"
+    },
+    {
+      "discoveredLabels": {
+        "__address__": "172.19.0.5:8080",
+        "__meta_dns_name": "api-service",
+        "__metrics_path__": "/metrics",
+        "__scheme__": "http",
+        "__scrape_interval__": "5s",
+        "__scrape_timeout__": "4s",
+        "job": "model"
+      },
+      "labels": {
+        "instance": "172.19.0.5:8080",
+        "job": "model"
+      },
+      "scrapePool": "model",
+      "scrapeUrl": "http://172.19.0.5:8080/metrics",
+      "globalUrl": "http://172.19.0.5:8080/metrics",
+      "lastError": "",
+      "lastScrape": "2026-11-29T08:30:43.318898564Z",
+      "lastScrapeDuration": 0.004132391,
+      "health": "up",
+      "scrapeInterval": "5s",
+      "scrapeTimeout": "4s"
+    },
+    {
+      "discoveredLabels": {
+        "__address__": "172.19.0.6:8080",
+        "__meta_dns_name": "api-service",
+        "__metrics_path__": "/metrics",
+        "__scheme__": "http",
+        "__scrape_interval__": "5s",
+        "__scrape_timeout__": "4s",
+        "job": "model"
+      },
+      "labels": {
+        "instance": "172.19.0.6:8080",
+        "job": "model"
+      },
+      "scrapePool": "model",
+      "scrapeUrl": "http://172.19.0.6:8080/metrics",
+      "globalUrl": "http://172.19.0.6:8080/metrics",
+      "lastError": "",
+      "lastScrape": "2026-11-29T08:30:39.762343Z",
+      "lastScrapeDuration": 0.003897115,
+      "health": "up",
+      "scrapeInterval": "5s",
+      "scrapeTimeout": "4s"
+    }
+  ],
+  "queries": {
+    "kn_resource_memory_bytes{scope=\"container\"}": [
+      {
+        "metric": {
+          "__name__": "kn_resource_memory_bytes",
+          "instance": "172.19.0.6:8080",
+          "job": "model",
+          "scope": "container"
+        },
+        "value": [
+          1795941044.371,
+          "215916544"
+        ]
+      },
+      {
+        "metric": {
+          "__name__": "kn_resource_memory_bytes",
+          "instance": "172.19.0.3:8080",
+          "job": "model",
+          "scope": "container"
+        },
+        "value": [
+          1795941044.371,
+          "216641536"
+        ]
+      },
+      {
+        "metric": {
+          "__name__": "kn_resource_memory_bytes",
+          "instance": "172.19.0.5:8080",
+          "job": "model",
+          "scope": "container"
+        },
+        "value": [
+          1795941044.371,
+          "217694208"
+        ]
+      }
+    ],
+    "kn_resource_cpu_seconds_total{scope=\"container\"}": [
+      {
+        "metric": {
+          "__name__": "kn_resource_cpu_seconds_total",
+          "instance": "172.19.0.6:8080",
+          "job": "model",
+          "scope": "container"
+        },
+        "value": [
+          1795941044.372,
+          "42.608652"
+        ]
+      },
+      {
+        "metric": {
+          "__name__": "kn_resource_cpu_seconds_total",
+          "instance": "172.19.0.3:8080",
+          "job": "model",
+          "scope": "container"
+        },
+        "value": [
+          1795941044.372,
+          "42.813498"
+        ]
+      },
+      {
+        "metric": {
+          "__name__": "kn_resource_cpu_seconds_total",
+          "instance": "172.19.0.5:8080",
+          "job": "model",
+          "scope": "container"
+        },
+        "value": [
+          1795941044.372,
+          "43.048575"
+        ]
+      }
+    ],
+    "kn_predictions_total": [
+      {
+        "metric": {
+          "__name__": "kn_predictions_total",
+          "instance": "172.19.0.3:8080",
+          "job": "model",
+          "program": "mbg",
+          "sentiment": "negative"
+        },
+        "value": [
+          1795941044.373,
+          "294"
+        ]
+      },
+      {
+        "metric": {
+          "__name__": "kn_predictions_total",
+          "instance": "172.19.0.3:8080",
+          "job": "model",
+          "program": "ckg",
+          "sentiment": "neutral"
+        },
+        "value": [
+          1795941044.373,
+          "176"
+        ]
+      },
+      {
+        "metric": {
+          "__name__": "kn_predictions_total",
+          "instance": "172.19.0.3:8080",
+          "job": "model",
+          "program": "sekolah_rakyat",
+          "sentiment": "neutral"
+        },
+        "value": [
+          1795941044.373,
+          "121"
+        ]
+      },
+      {
+        "metric": {
+          "__name__": "kn_predictions_total",
+          "instance": "172.19.0.3:8080",
+          "job": "model",
+          "program": "kopdes",
+          "sentiment": "negative"
+        },
+        "value": [
+          1795941044.373,
+          "360"
+        ]
+      },
+      {
+        "metric": {
+          "__name__": "kn_predictions_total",
+          "instance": "172.19.0.5:8080",
+          "job": "model",
+          "program": "ckg",
+          "sentiment": "neutral"
+        },
+        "value": [
+          1795941044.373,
+          "179"
+        ]
+      },
+      {
+        "metric": {
+          "__name__": "kn_predictions_total",
+          "instance": "172.19.0.5:8080",
+          "job": "model",
+          "program": "kopdes",
+          "sentiment": "negative"
+        },
+        "value": [
+          1795941044.373,
+          "367"
+        ]
+      },
+      {
+        "metric": {
+          "__name__": "kn_predictions_total",
+          "instance": "172.19.0.5:8080",
+          "job": "model",
+          "program": "kopdes",
+          "sentiment": "positive"
+        },
+        "value": [
+          1795941044.373,
+          "58"
+        ]
+      },
+      {
+        "metric": {
+          "__name__": "kn_predictions_total",
+          "instance": "172.19.0.5:8080",
+          "job": "model",
+          "program": "sekolah_rakyat",
+          "sentiment": "neutral"
+        },
+        "value": [
+          1795941044.373,
+          "121"
+        ]
+      },
+      {
+        "metric": {
+          "__name__": "kn_predictions_total",
+          "instance": "172.19.0.5:8080",
+          "job": "model",
+          "program": "mbg",
+          "sentiment": "neutral"
+        },
+        "value": [
+          1795941044.373,
+          "58"
+        ]
+      },
+      {
+        "metric": {
+          "__name__": "kn_predictions_total",
+          "instance": "172.19.0.6:8080",
+          "job": "model",
+          "program": "sekolah_rakyat",
+          "sentiment": "neutral"
+        },
+        "value": [
+          1795941044.373,
+          "118"
+        ]
+      },
+      {
+        "metric": {
+          "__name__": "kn_predictions_total",
+          "instance": "172.19.0.6:8080",
+          "job": "model",
+          "program": "mbg",
+          "sentiment": "positive"
+        },
+        "value": [
+          1795941044.373,
+          "61"
+        ]
+      },
+      {
+        "metric": {
+          "__name__": "kn_predictions_total",
+          "instance": "172.19.0.6:8080",
+          "job": "model",
+          "program": "ckg",
+          "sentiment": "neutral"
+        },
+        "value": [
+          1795941044.373,
+          "185"
+        ]
+      },
+      {
+        "metric": {
+          "__name__": "kn_predictions_total",
+          "instance": "172.19.0.6:8080",
+          "job": "model",
+          "program": "mbg",
+          "sentiment": "negative"
+        },
+        "value": [
+          1795941044.373,
+          "300"
+        ]
+      },
+      {
+        "metric": {
+          "__name__": "kn_predictions_total",
+          "instance": "172.19.0.6:8080",
+          "job": "model",
+          "program": "kopdes",
+          "sentiment": "positive"
+        },
+        "value": [
+          1795941044.373,
+          "60"
+        ]
+      },
+      {
+        "metric": {
+          "__name__": "kn_predictions_total",
+          "instance": "172.19.0.6:8080",
+          "job": "model",
+          "program": "mbg",
+          "sentiment": "neutral"
+        },
+        "value": [
+          1795941044.373,
+          "59"
+        ]
+      },
+      {
+        "metric": {
+          "__name__": "kn_predictions_total",
+          "instance": "172.19.0.6:8080",
+          "job": "model",
+          "program": "kopdes",
+          "sentiment": "negative"
+        },
+        "value": [
+          1795941044.373,
+          "346"
+        ]
+      },
+      {
+        "metric": {
+          "__name__": "kn_predictions_total",
+          "instance": "172.19.0.3:8080",
+          "job": "model",
+          "program": "mbg",
+          "sentiment": "neutral"
+        },
+        "value": [
+          1795941044.373,
+          "63"
+        ]
+      },
+      {
+        "metric": {
+          "__name__": "kn_predictions_total",
+          "instance": "172.19.0.3:8080",
+          "job": "model",
+          "program": "kopdes",
+          "sentiment": "positive"
+        },
+        "value": [
+          1795941044.373,
+          "62"
+        ]
+      },
+      {
+        "metric": {
+          "__name__": "kn_predictions_total",
+          "instance": "172.19.0.3:8080",
+          "job": "model",
+          "program": "sekolah_rakyat",
+          "sentiment": "negative"
+        },
+        "value": [
+          1795941044.373,
+          "299"
+        ]
+      },
+      {
+        "metric": {
+          "__name__": "kn_predictions_total",
+          "instance": "172.19.0.3:8080",
+          "job": "model",
+          "program": "mbg",
+          "sentiment": "positive"
+        },
+        "value": [
+          1795941044.373,
+          "60"
+        ]
+      },
+      {
+        "metric": {
+          "__name__": "kn_predictions_total",
+          "instance": "172.19.0.5:8080",
+          "job": "model",
+          "program": "sekolah_rakyat",
+          "sentiment": "negative"
+        },
+        "value": [
+          1795941044.373,
+          "298"
+        ]
+      },
+      {
+        "metric": {
+          "__name__": "kn_predictions_total",
+          "instance": "172.19.0.5:8080",
+          "job": "model",
+          "program": "mbg",
+          "sentiment": "positive"
+        },
+        "value": [
+          1795941044.373,
+          "59"
+        ]
+      },
+      {
+        "metric": {
+          "__name__": "kn_predictions_total",
+          "instance": "172.19.0.5:8080",
+          "job": "model",
+          "program": "mbg",
+          "sentiment": "negative"
+        },
+        "value": [
+          1795941044.373,
+          "302"
+        ]
+      },
+      {
+        "metric": {
+          "__name__": "kn_predictions_total",
+          "instance": "172.19.0.6:8080",
+          "job": "model",
+          "program": "sekolah_rakyat",
+          "sentiment": "negative"
+        },
+        "value": [
+          1795941044.373,
+          "297"
+        ]
+      },
+      {
+        "metric": {
+          "__name__": "kn_predictions_total",
+          "instance": "172.19.0.6:8080",
+          "job": "model",
+          "program": "ckg",
+          "sentiment": "negative"
+        },
+        "value": [
+          1795941044.373,
+          "238"
+        ]
+      },
+      {
+        "metric": {
+          "__name__": "kn_predictions_total",
+          "instance": "172.19.0.3:8080",
+          "job": "model",
+          "program": "ckg",
+          "sentiment": "negative"
+        },
+        "value": [
+          1795941044.373,
+          "241"
+        ]
+      },
+      {
+        "metric": {
+          "__name__": "kn_predictions_total",
+          "instance": "172.19.0.5:8080",
+          "job": "model",
+          "program": "ckg",
+          "sentiment": "negative"
+        },
+        "value": [
+          1795941044.373,
+          "236"
+        ]
+      }
+    ],
+    "kn_prediction_confidence_count": [
+      {
+        "metric": {
+          "__name__": "kn_prediction_confidence_count",
+          "instance": "172.19.0.3:8080",
+          "job": "model",
+          "program": "mbg"
+        },
+        "value": [
+          1795941044.375,
+          "417"
+        ]
+      },
+      {
+        "metric": {
+          "__name__": "kn_prediction_confidence_count",
+          "instance": "172.19.0.3:8080",
+          "job": "model",
+          "program": "ckg"
+        },
+        "value": [
+          1795941044.375,
+          "417"
+        ]
+      },
+      {
+        "metric": {
+          "__name__": "kn_prediction_confidence_count",
+          "instance": "172.19.0.3:8080",
+          "job": "model",
+          "program": "sekolah_rakyat"
+        },
+        "value": [
+          1795941044.375,
+          "420"
+        ]
+      },
+      {
+        "metric": {
+          "__name__": "kn_prediction_confidence_count",
+          "instance": "172.19.0.3:8080",
+          "job": "model",
+          "program": "kopdes"
+        },
+        "value": [
+          1795941044.375,
+          "422"
+        ]
+      },
+      {
+        "metric": {
+          "__name__": "kn_prediction_confidence_count",
+          "instance": "172.19.0.5:8080",
+          "job": "model",
+          "program": "ckg"
+        },
+        "value": [
+          1795941044.375,
+          "415"
+        ]
+      },
+      {
+        "metric": {
+          "__name__": "kn_prediction_confidence_count",
+          "instance": "172.19.0.5:8080",
+          "job": "model",
+          "program": "kopdes"
+        },
+        "value": [
+          1795941044.375,
+          "425"
+        ]
+      },
+      {
+        "metric": {
+          "__name__": "kn_prediction_confidence_count",
+          "instance": "172.19.0.5:8080",
+          "job": "model",
+          "program": "sekolah_rakyat"
+        },
+        "value": [
+          1795941044.375,
+          "419"
+        ]
+      },
+      {
+        "metric": {
+          "__name__": "kn_prediction_confidence_count",
+          "instance": "172.19.0.5:8080",
+          "job": "model",
+          "program": "mbg"
+        },
+        "value": [
+          1795941044.375,
+          "419"
+        ]
+      },
+      {
+        "metric": {
+          "__name__": "kn_prediction_confidence_count",
+          "instance": "172.19.0.6:8080",
+          "job": "model",
+          "program": "sekolah_rakyat"
+        },
+        "value": [
+          1795941044.375,
+          "415"
+        ]
+      },
+      {
+        "metric": {
+          "__name__": "kn_prediction_confidence_count",
+          "instance": "172.19.0.6:8080",
+          "job": "model",
+          "program": "mbg"
+        },
+        "value": [
+          1795941044.375,
+          "420"
+        ]
+      },
+      {
+        "metric": {
+          "__name__": "kn_prediction_confidence_count",
+          "instance": "172.19.0.6:8080",
+          "job": "model",
+          "program": "ckg"
+        },
+        "value": [
+          1795941044.375,
+          "423"
+        ]
+      },
+      {
+        "metric": {
+          "__name__": "kn_prediction_confidence_count",
+          "instance": "172.19.0.6:8080",
+          "job": "model",
+          "program": "kopdes"
+        },
+        "value": [
+          1795941044.375,
+          "406"
+        ]
+      }
+    ],
+    "kn_inference_http_duration_seconds_count": [
+      {
+        "metric": {
+          "__name__": "kn_inference_http_duration_seconds_count",
+          "instance": "172.19.0.6:8080",
+          "job": "model"
+        },
+        "value": [
+          1795941044.376,
+          "1664"
+        ]
+      },
+      {
+        "metric": {
+          "__name__": "kn_inference_http_duration_seconds_count",
+          "instance": "172.19.0.3:8080",
+          "job": "model"
+        },
+        "value": [
+          1795941044.376,
+          "1676"
+        ]
+      },
+      {
+        "metric": {
+          "__name__": "kn_inference_http_duration_seconds_count",
+          "instance": "172.19.0.5:8080",
+          "job": "model"
+        },
+        "value": [
+          1795941044.376,
+          "1678"
+        ]
+      }
+    ]
+  },
+  "alerts": {
+    "status": "success",
+    "data": {
+      "alerts": [
+        {
+          "labels": {
+            "alertname": "PredictionDistributionChanged",
+            "instance": "172.19.0.3:8080",
+            "job": "model",
+            "severity": "warning"
+          },
+          "annotations": {
+            "summary": "Prediction mix differs from synthetic baseline; review required"
+          },
+          "state": "firing",
+          "activeAt": "2026-11-29T08:29:03.019782579Z",
+          "value": "3.8045401426024816e-01"
+        },
+        {
+          "labels": {
+            "alertname": "PredictionDistributionChanged",
+            "instance": "172.19.0.5:8080",
+            "job": "model",
+            "severity": "warning"
+          },
+          "annotations": {
+            "summary": "Prediction mix differs from synthetic baseline; review required"
+          },
+          "state": "firing",
+          "activeAt": "2026-11-29T08:29:08.019782579Z",
+          "value": "3.5671581370075583e-01"
+        },
+        {
+          "labels": {
+            "alertname": "PredictionDistributionChanged",
+            "instance": "172.19.0.6:8080",
+            "job": "model",
+            "severity": "warning"
+          },
+          "annotations": {
+            "summary": "Prediction mix differs from synthetic baseline; review required"
+          },
+          "state": "firing",
+          "activeAt": "2026-11-29T08:29:08.019782579Z",
+          "value": "3.643339123886696e-01"
+        }
+      ]
+    }
+  },
+  "production": {
+    "model_name": "kuping-negara-sentiment-lk07-simulation",
+    "version": "1",
+    "stage": "Production",
+    "production_uri": "models:/kuping-negara-sentiment-lk07-simulation/Production",
+    "pinned_uri": "models:/kuping-negara-sentiment-lk07-simulation/1",
+    "run_id": "b24847e7c86040acbeada6bc373861d2",
+    "artifact_sha256": "b22f4b288a4d0f443e542eb4c88c5e89d7bbe0c2cf12a9699de2e4e7cc91e0f5",
+    "tracking_uri": "http://127.0.0.1:5000",
+    "mlflow_version": "3.17.1",
+    "exported_at": "2026-11-27T05:45:54.126278+00:00",
+    "simulation_only": "true",
+    "deployment_approved": "false"
+  },
+  "summary": {
+    "rps_per_replica": [
+      {
+        "metric": {
+          "instance": "172.19.0.3:8080"
+        },
+        "value": [
+          1795941044.379,
+          "4"
+        ]
+      },
+      {
+        "metric": {
+          "instance": "172.19.0.5:8080"
+        },
+        "value": [
+          1795941044.379,
+          "4"
+        ]
+      },
+      {
+        "metric": {
+          "instance": "172.19.0.6:8080"
+        },
+        "value": [
+          1795941044.379,
+          "4"
+        ]
+      }
+    ],
+    "http_p95_seconds": [
+      {
+        "metric": {},
+        "value": [
+          1795941044.38,
+          "0.025"
+        ]
+      }
+    ],
+    "mean_confidence": [
+      {
+        "metric": {},
+        "value": [
+          1795941044.381,
+          "0.46487626081577105"
+        ]
+      }
+    ],
+    "prediction_jsd": [
+      {
+        "metric": {
+          "__name__": "kn_prediction_js_divergence",
+          "instance": "172.19.0.6:8080",
+          "job": "model"
+        },
+        "value": [
+          1795941044.382,
+          "0.3643339123886696"
+        ]
+      },
+      {
+        "metric": {
+          "__name__": "kn_prediction_js_divergence",
+          "instance": "172.19.0.3:8080",
+          "job": "model"
+        },
+        "value": [
+          1795941044.382,
+          "0.38045401426024816"
+        ]
+      },
+      {
+        "metric": {
+          "__name__": "kn_prediction_js_divergence",
+          "instance": "172.19.0.5:8080",
+          "job": "model"
+        },
+        "value": [
+          1795941044.382,
+          "0.3803857080134241"
+        ]
+      }
+    ],
+    "cpu_percent_per_replica": [
+      {
+        "metric": {
+          "instance": "172.19.0.6:8080",
+          "job": "model",
+          "scope": "container"
+        },
+        "value": [
+          1795941044.383,
+          "7.10474181818181"
+        ]
+      },
+      {
+        "metric": {
+          "instance": "172.19.0.3:8080",
+          "job": "model",
+          "scope": "container"
+        },
+        "value": [
+          1795941044.383,
+          "7.484365454545461"
+        ]
+      },
+      {
+        "metric": {
+          "instance": "172.19.0.5:8080",
+          "job": "model",
+          "scope": "container"
+        },
+        "value": [
+          1795941044.383,
+          "7.223283636363634"
+        ]
+      }
+    ],
+    "ram_bytes_per_replica": [
+      {
+        "metric": {
+          "__name__": "kn_resource_memory_bytes",
+          "instance": "172.19.0.6:8080",
+          "job": "model",
+          "scope": "container"
+        },
+        "value": [
+          1795941044.384,
+          "215916544"
+        ]
+      },
+      {
+        "metric": {
+          "__name__": "kn_resource_memory_bytes",
+          "instance": "172.19.0.3:8080",
+          "job": "model",
+          "scope": "container"
+        },
+        "value": [
+          1795941044.384,
+          "216641536"
+        ]
+      },
+      {
+        "metric": {
+          "__name__": "kn_resource_memory_bytes",
+          "instance": "172.19.0.5:8080",
+          "job": "model",
+          "scope": "container"
+        },
+        "value": [
+          1795941044.384,
+          "217694208"
+        ]
+      }
+    ]
+  },
+  "grafana": {
+    "health": {
+      "database": "ok",
+      "version": "12.3.0",
+      "commit": "20051fb1fc604fc54aae76356da1c14612af41d0"
+    },
+    "dashboard_uid": "kuping-negara-lk11",
+    "panels": 15
+  }
+}
